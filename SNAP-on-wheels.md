@@ -4,7 +4,7 @@ Deserts:
 http://www.greensboro-nc.gov/modules/showdocument.aspx?documentid=14791
 
 Calculator:
-http://www.ndhealth.gov/dhs/foodstampcalc.asp
+http://www.ndhealth.gov/dhs/foodstampCalculator.asp
 
 Wholesale food prices:
 http://www.ams.usda.gov/mnreports/ra_fv001.txt
